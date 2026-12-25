@@ -8,10 +8,8 @@ Weihnachten 2026 · Hausrezept mit Sahne und Vanille
 - 200 g Puderzucker
 - 250 ml Sahne
 - 100 ml Vollmilch
-- 250 ml weißer Rum oder Doppelkorn (38–40 %)
+- 250 ml brauner Rum (38–40 %)
 - Mark einer Vanilleschote oder 2 Päckchen Bourbon-Vanillezucker
-
-Die Spirituose ist als Auswahl angegeben. Welche Sorte wir an Weihnachten tatsächlich genommen haben, ist nicht festgehalten.
 
 ## Zubereitung
 
